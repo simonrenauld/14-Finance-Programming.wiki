@@ -14,6 +14,26 @@ Success or failure: Avoid stopping your learning too quickly.
 
 Algorithmic trading and finance programming involve using mathematical models and software tools to execute trades on financial markets automatically. Here's an overview of key concepts, tools, and techniques used in this field:
 
+## Financial Language: Terms and Definitions
+
+Understanding the terminology used in finance is crucial for anyone involved in algorithmic trading and quantitative finance. Here are some basic terms and definitions:
+
+1. **Asset**: Any resource with economic value that is owned or controlled with the expectation that it will provide future benefit.
+2. **Liability**: A financial obligation or debt owed by a person or organization to another party.
+3. **Equity**: The value of an ownership interest in an asset or business, calculated as assets minus liabilities.
+4. **Derivative**: A financial security whose value is dependent upon or derived from an underlying asset or group of assets. Common derivatives include futures, options, and swaps.
+5. **Stock**: A type of security that signifies ownership in a corporation and represents a claim on part of the corporation's assets and earnings.
+6. **Bond**: A fixed income instrument that represents a loan made by an investor to a borrower (typically corporate or governmental).
+7. **Market Capitalization (Market Cap)**: The total market value of a company's outstanding shares of stock, calculated by multiplying the share price by the number of shares.
+8. **Liquidity**: The ability of an asset to be quickly bought or sold in the market without affecting its price.
+9. **Volatility**: A statistical measure of the dispersion of returns for a given security or market index; often measured by standard deviation or variance between returns.
+10. **Dividend**: A distribution of a portion of a company's earnings to its shareholders, usually in the form of cash or additional shares.
+11. **Yield**: The income return on an investment, such as the interest or dividends received from holding a particular security, usually expressed annually as a percentage based on the investment's cost, current market value, or face value.
+12. **Portfolio**: A collection of financial investments like stocks, bonds, commodities, cash, and cash equivalents, including mutual funds and ETFs.
+13. **Hedge**: An investment made to reduce the risk of adverse price movements in an asset, often by taking an offsetting position in a related security.
+14. **Arbitrage**: The simultaneous purchase and sale of an asset to profit from a difference in the price in different markets.
+15. **Risk Management**: The process of identification, analysis, and acceptance or mitigation of uncertainty in investment decisions.
+
 ## Key Concepts
 
 1. **Algorithmic Trading**: The use of computer algorithms to automatically make trading decisions, submit orders, and manage trades based on predefined criteria.
