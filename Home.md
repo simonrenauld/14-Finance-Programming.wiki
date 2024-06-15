@@ -70,6 +70,7 @@ Understanding the terminology used in finance is crucial for anyone involved in 
 4. **[Machine Learning for Financial Risk Management with Python: Algorithms for Modeling Risk](https://www.amazon.com/Machine-Learning-Financial-Risk-Management/dp/1119596364)**
 5. **[Python for Algorithmic Trading: From Idea to Cloud Deployment](https://www.amazon.com/Python-Algorithmic-Trading-Cloud-Deployment/dp/149205335X)**
 6. **[Data Quality Engineering in Financial Services](https://www.amazon.com/Data-Quality-Engineering-Financial-Services-ebook/dp/B0BJTVVT3S)**
+7. **[Computational Finance with R](https://www.amazon.in/Computational-Finance-Indian-Statistical-Institute/dp/9811920079)**
 
 ## Language Hierarchy in Algorithmic Trading
 
