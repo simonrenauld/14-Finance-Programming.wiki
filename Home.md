@@ -60,6 +60,7 @@ Understanding the terminology used in finance is crucial for anyone involved in 
 6. **TensorFlow/PyTorch**: For deep learning models.
 7. **QuantLib**: For quantitative finance.
 8. **TA-Lib**: For technical analysis.
+9. **SymPy** symbolic mathematics with Python, which sometimes comes in handy when dealing with financial models and algorithms.
 
 ## Recommended Books
 
