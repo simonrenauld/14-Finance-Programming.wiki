@@ -82,3 +82,20 @@ S1 = np.array([20, 5])
 # Calculate the expectation
 expectation = np.dot(P, S1)
 print(f"Expectation: {expectation}")  # Output: 11.0
+
+Calculating the expected return and rate of return
+
+def expected_return(x0, x1, P):
+    return np.dot(P, x1) - x0
+
+def expected_rate_of_return(x0, x1, P):
+    return (np.dot(P, x1) - x0) / x0
+
+# Calculate expected return
+ER = expected_return(S0, S1, P)
+print(f"Expected Return: {ER}")  # Output: 1.0
+
+# Calculate expected rate of return
+mu = expected_rate_of_return(S0, S1, P)
+print(f"Expected Rate of Return: {mu}")  # Output: 0.1
+
