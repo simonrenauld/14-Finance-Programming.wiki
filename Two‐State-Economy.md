@@ -45,221 +45,40 @@ Risk involves probabilities of different economic states occurring. Probabilitie
 Python Implementation:
 Python can model these concepts using data types like int for integers and float for real numbers. Functions can calculate returns, present values, and NPVs, while packages like NumPy handle vectors and matrices for complex financial modeling.
 
-Expectation
-In probability theory, the expectation (or expected value) of a random variable is the long-run average value it takes after many repetitions of an experiment. For a discrete random variable 
-𝑆
-1
-S 
-1
-​
-  with possible outcomes 
-𝑆
-1
-,
-𝑢
-S 
-1,u
-​
-  and 
-𝑆
-1
-,
-𝑑
-S 
-1,d
-​
- , and probabilities 
-𝑝
-p and 
-1
-−
-𝑝
-1−p respectively, the expectation 
-𝐸
-[
-𝑆
-1
-]
-E[S 
-1
-​
- ] is calculated as:
+Financial Asset Analysis using Probability Measures
+In this section, we will explore how to calculate the expectation, expected return, rate of return, and volatility of a financial asset. These calculations rely on probability measures and linear algebra concepts, which we will implement using Python's NumPy library.
 
-𝐸
-[
-𝑆
-1
-]
-=
-𝑝
-⋅
-𝑆
-1
-,
-𝑢
-+
-(
-1
-−
-𝑝
-)
-⋅
-𝑆
-1
-,
-𝑑
-E[S 
-1
-​
- ]=p⋅S 
-1,u
-​
- +(1−p)⋅S 
-1,d
-​
- 
+## Financial Asset Analysis using Probability Measures
 
-Example Calculation
-Given:
+In this section, we will explore how to calculate the expectation, expected return, rate of return, and volatility of a financial asset. These calculations rely on probability measures and linear algebra concepts, which we will implement using Python's NumPy library.
 
-𝑆
-1
-,
-𝑢
-=
-20
-S 
-1,u
-​
- =20
-𝑆
-1
-,
-𝑑
-=
-5
-S 
-1,d
-​
- =5
-𝑝
-=
-0.4
-p=0.4
-The expectation is:
+### Expectation
 
-𝐸
-[
-𝑆
-1
-]
-=
-0.4
-⋅
-20
-+
-0.6
-⋅
-5
-=
-8
-+
-3
-=
-11
-E[S 
-1
-​
- ]=0.4⋅20+0.6⋅5=8+3=11
+The expectation (or expected value) of a random variable represents its average value over many repetitions of an experiment. For a financial asset with a price process \( S = \{S_0, S_1\} \), where \( S_1 \) is uncertain, the expectation under a probability measure \( P \) is the weighted average of possible outcomes.
 
-Dot Product Interpretation
-The expectation can also be seen as the dot product of two vectors:
+For an asset with:
+- \( S_{1,u} = 20 \) (price if the market goes up)
+- \( S_{1,d} = 5 \) (price if the market goes down)
+- \( p = 0.4 \) (probability of the market going up)
 
-Probability vector: 
-𝑃
-=
-(
-𝑝
-1
-−
-𝑝
-)
-P=( 
-p
-1−p
-​
- )
-Price vector: 
-𝑆
-1
-=
-(
-𝑆
-1
-,
-𝑢
-𝑆
-1
-,
-𝑑
-)
-S 
-1
-​
- =( 
-S 
-1,u
-​
- 
-S 
-1,d
-​
- 
-​
- )
-So,
+The expectation \( \mathbb{E}[S_1] \) is:
 
-𝐸
-[
-𝑆
-1
-]
-=
-𝑃
-⋅
-𝑆
-1
-=
-𝑝
-⋅
-𝑆
-1
-,
-𝑢
-+
-(
-1
-−
-𝑝
-)
-⋅
-𝑆
-1
-,
-𝑑
-E[S 
-1
-​
- ]=P⋅S 
-1
-​
- =p⋅S 
-1,u
-​
- +(1−p)⋅S 
-1,d
-​
- 
+$$
+\mathbb{E}[S_1] = p \cdot S_{1,u} + (1-p) \cdot S_{1,d}
+$$
 
-Python Implementation
-Using NumPy:
+### Python Implementation
+
+Using NumPy to calculate the expectation:
+
+```python
+import numpy as np
+
+# Define the probabilities and prices
+P = np.array([0.4, 0.6])
+S0 = 10
+S1 = np.array([20, 5])
+
+# Calculate the expectation
+expectation = np.dot(P, S1)
+print(f"Expectation: {expectation}")  # Output: 11.0
